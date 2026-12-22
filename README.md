@@ -1,0 +1,21 @@
+# Gym
+
+Minimalistische Trainings-App: drei Trainingstage, Gewicht und Ausführung pro Satz, Pausentimer, Kalender und Fortschritt pro Monat.
+
+**App öffnen:** https://nicoklein-nkzsde.github.io/gym/
+
+Auf dem iPhone in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen. Danach läuft sie im Vollbild und auch offline.
+
+Trainingsdaten bleiben auf dem Gerät und landen nicht in diesem Repo. Unter „Fortschritt“ lassen sie sich sichern und wieder laden.
+
+## Aufbau
+
+- `index.html`: komplette App ohne Build-Schritt
+- `body.js`: 3D-Körper
+- `g/`: Bilder der Geräte
+- `sw.js`: Offline-Speicher. Die Versionsnummer darin bei jeder Änderung erhöhen.
+
+## Lizenzen
+
+- 3D-Körper (`body.js`): abgeleitet von [Z-Anatomy](https://www.z-anatomy.com), das auf BodyParts3D (The Database Center for Life Science) basiert, unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Bearbeitet: Auswahl der Muskeln, Vereinfachung, Muskelgruppen.
+- Schrift: Geist, SIL Open Font License, siehe `fonts/LICENSE-Geist.txt`
