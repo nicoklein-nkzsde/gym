@@ -11,7 +11,7 @@ Trainingsdaten bleiben auf dem Gerät und landen nicht in diesem Repo. Unter „
 ## Aufbau
 
 - `index.html`: komplette App ohne Build-Schritt
-- `body.js`: 3D-Körper
+- `body.js`: 3D-Körper mit Gelenken, macht die Übungen vor
 - `g/`: Bilder der Geräte
 - `start/`: Startbilder fürs iPhone
 - `sw.js`: Offline-Speicher. Die Versionsnummer darin bei jeder Änderung erhöhen.
