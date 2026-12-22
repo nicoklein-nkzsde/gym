@@ -1,18 +1,19 @@
 # Gym
 
-Minimalistische Trainings-App: drei Trainingstage, Gewicht und Ausführung pro Satz, Pausentimer, Kalender und Fortschritt pro Monat.
+Minimalistische Trainings-App: drei Trainingstage, Gewicht und Ausführung pro Satz, Pausentimer, Kalender, Fortschritt pro Monat und Profil mit Statistiken und Messungen.
 
 **App öffnen:** https://nicoklein-nkzsde.github.io/gym/
 
 Auf dem iPhone in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen. Danach läuft sie im Vollbild und auch offline.
 
-Trainingsdaten bleiben auf dem Gerät und landen nicht in diesem Repo. Unter „Fortschritt“ lassen sie sich sichern und wieder laden.
+Trainingsdaten bleiben auf dem Gerät und landen nicht in diesem Repo. Unter „Profil“ lassen sie sich sichern und wieder laden.
 
 ## Aufbau
 
 - `index.html`: komplette App ohne Build-Schritt
 - `body.js`: 3D-Körper
 - `g/`: Bilder der Geräte
+- `start/`: Startbilder fürs iPhone
 - `sw.js`: Offline-Speicher. Die Versionsnummer darin bei jeder Änderung erhöhen.
 
 ## Lizenzen
