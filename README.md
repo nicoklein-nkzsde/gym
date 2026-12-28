@@ -21,3 +21,7 @@ Trainingsdaten bleiben auf dem Gerät und landen nicht in diesem Repo. Unter „
 - 3D-Körper (`body.js`): abgeleitet von [Z-Anatomy](https://www.z-anatomy.com), das auf BodyParts3D (The Database Center for Life Science) basiert, unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Bearbeitet: Auswahl der Muskeln, Vereinfachung, Muskelgruppen.
 - Schrift: Geist, SIL Open Font License, siehe `fonts/LICENSE-Geist.txt`
 - Punktziffern: Doto, SIL Open Font License, siehe `fonts/LICENSE-Doto.txt`
+
+## Duell-Modus
+
+Freunde treten 7 Tage gegeneinander an, es zählt die eigene Steigerung. Die Datenbank steht in `server/duell.sql` (Postgres, z. B. Supabase). Danach Projekt-Adresse und öffentlichen Schlüssel (`sb_publishable_…`) in `index.html` bei `const SRV` eintragen. Niemals den geheimen Schlüssel verwenden. Ohne Eintrag läuft eine Vorschau mit Testgegnern.
